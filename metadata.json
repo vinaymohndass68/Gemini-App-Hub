@@ -1,0 +1,8 @@
+{
+  "name": "Gemini App Hub",
+  "description": "A sophisticated portal for managing and launching your Gemini-powered applications. Features automated description generation and dynamic app discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
